@@ -1,0 +1,22 @@
+{
+  "formato": "simulador-so/escenario",
+  "version": 1,
+  "titulo": "Fragmentación externa (dinámica)",
+  "descripcion": "Memoria dinámica, primer ajuste, FCFS con 2 núcleos. Entre t = 0,4 s y t = 0,9 s, P5 (12k) espera con 16k libres repartidos en dos huecos de 8k: F.E. 16k (40%). En t = 1 s termina P2, los huecos se fusionan y P5 entra.",
+  "config": {
+    "planificador": "FCFS",
+    "quantum_s": 0.2,
+    "memoria": "dynamic",
+    "ajuste": "first",
+    "nucleos": 2,
+    "so_k": 10,
+    "memoria_libre_k": 30
+  },
+  "procesos": [
+    { "memoria_k": 8, "duracion_s": 0.2, "llegada_s": 0 },
+    { "memoria_k": 6, "duracion_s": 1, "llegada_s": 0 },
+    { "memoria_k": 8, "duracion_s": 0.2, "llegada_s": 0 },
+    { "memoria_k": 8, "duracion_s": 1, "llegada_s": 0 },
+    { "memoria_k": 12, "duracion_s": 0.3, "llegada_s": 0 }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formato": "simulador-so/escenario",
+  "version": 1,
+  "titulo": "Taller: estática, peor ajuste, FCFS",
+  "descripcion": "Caso de validación del taller. En t = 2,1 s: ocupado 22k (55%), libre 14k (35%), F.I. 4k (10%) y F.E. 0, como en el Excel.",
+  "config": {
+    "planificador": "FCFS",
+    "quantum_s": 0.2,
+    "memoria": "static",
+    "ajuste": "worst",
+    "nucleos": 1,
+    "so_k": 10,
+    "memoria_libre_k": 30,
+    "particiones_k": [4, 10, 16]
+  },
+  "procesos": [
+    { "memoria_k": 4, "duracion_s": 0.3, "llegada_s": 0 },
+    { "memoria_k": 2, "duracion_s": 0.1, "llegada_s": 0 },
+    { "memoria_k": 7, "duracion_s": 0.5, "llegada_s": 0 },
+    { "memoria_k": 15, "duracion_s": 0.4, "llegada_s": 0 },
+    { "memoria_k": 8, "duracion_s": 0.8, "llegada_s": 0 },
+    { "memoria_k": 12, "duracion_s": 0.2, "llegada_s": 0 }
+  ]
+}
